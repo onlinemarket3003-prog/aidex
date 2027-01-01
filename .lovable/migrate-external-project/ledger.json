@@ -1,0 +1,7 @@
+[
+ {"capability":"3D store: walking, looking, picking products, cart, loading screen","source":"3d-virtual-store-main.zip","outcome":"migrate","status":"verified","next_action":""},
+ {"capability":"Keyboard, pointer lock, touch joystick and tap controls","source":"src/components/Player.tsx","outcome":"migrate","status":"verified","next_action":""},
+ {"capability":"Textures and product pictures","source":"public/","outcome":"migrate","status":"done","next_action":""},
+ {"capability":"Embeddable library build (build:lib, exported VirtualShop)","source":"vite.config.ts","outcome":"not carried over","status":"reported","next_action":""},
+ {"capability":"Database, accounts, payments, external services","source":"archive","outcome":"none in source","status":"done","next_action":""}
+]
